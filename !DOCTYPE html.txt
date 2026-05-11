@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storm Chaser - Pemburu Badai</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        header {
+            background: linear-gradient(to right, #1e3a8a, #0ea5e9);
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #020617;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #38bdf8;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #38bdf8;
+        }
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌪️ Storm Chaser</h1>
+    <p>Pemburu Badai yang Menjelajah Demi Ilmu dan Dokumentasi</p>
+</header>
+
+<nav>
+    <a href="#pengertian">Pengertian</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#bahaya">Bahaya</a>
+    <a href="#alat">Peralatan</a>
+</nav>
+
+<section id="pengertian">
+    <div class="card">
+        <h2>📖 Apa itu Storm Chaser?</h2>
+        <p>
+            Storm chaser adalah orang yang secara aktif mengejar badai seperti tornado, 
+            badai petir, dan fenomena cuaca ekstrem lainnya untuk tujuan penelitian, 
+            dokumentasi, atau sekadar pengalaman pribadi.
+        </p>
+        <p>
+            Mereka biasanya mengikuti badai menggunakan mobil yang dilengkapi teknologi 
+            canggih seperti radar cuaca, GPS, dan kamera berkualitas tinggi.
+        </p>
+    </div>
+</section>
+
+<section id="tujuan">
+    <div class="card">
+        <h2>🎯 Tujuan Storm Chasing</h2>
+        <ul>
+            <li>Penelitian ilmiah tentang cuaca ekstrem</li>
+            <li>Mengumpulkan data untuk meningkatkan sistem peringatan dini</li>
+            <li>Fotografi dan videografi fenomena alam</li>
+            <li>Edukasi masyarakat tentang bahaya badai</li>
+        </ul>
+    </div>
+</section>
+
+<section id="bahaya">
+    <div class="card">
+        <h2>⚠️ Bahaya yang Dihadapi</h2>
+        <p>
+            Storm chasing bukan aktivitas yang aman. Risiko yang dihadapi antara lain:
+        </p>
+        <ul>
+            <li>Tornado yang tiba-tiba berubah arah</li>
+            <li>Hujan es besar</li>
+            <li>Petir yang sangat berbahaya</li>
+            <li>Jalan licin dan kecelakaan</li>
+        </ul>
+    </div>
+</section>
+
+<section id="alat">
+    <div class="card">
+        <h2>🧰 Peralatan Storm Chaser</h2>
+        <ul>
+            <li>Mobil khusus (biasanya SUV atau truk)</li>
+            <li>Radar cuaca portabel</li>
+            <li>Kamera profesional</li>
+            <li>GPS dan peta digital</li>
+            <li>Radio komunikasi</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Storm Chaser Web | Dibuat oleh Kamu 😎</p>
+</footer>
+
+</body>
+</html>
